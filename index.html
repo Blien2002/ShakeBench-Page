@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShakeBench · π0.5 60k · S0</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script defer src="videos.js"></script>
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>ShakeBench</h1>
+      <span>π0.5 <b>60k</b> · S0</span>
+    </header>
+    <div class="browser">
+      <nav aria-label="Task"></nav>
+      <section aria-label="Video pair">
+        <div class="selection">
+          <h2 id="task"></h2>
+          <div id="trials" role="group" aria-label="Trial"></div>
+        </div>
+        <div class="cameras">
+          <figure>
+            <figcaption>Main camera</figcaption>
+            <video id="main" muted playsinline preload="auto" width="256" height="256" aria-label="Main camera"></video>
+          </figure>
+          <figure>
+            <figcaption>Wrist camera</figcaption>
+            <video id="wrist" muted playsinline preload="auto" width="256" height="256" aria-label="Wrist camera"></video>
+          </figure>
+        </div>
+        <div class="controls">
+          <button id="play" disabled>Play</button>
+          <button id="back" aria-label="Previous frame" disabled>−</button>
+          <button id="forward" aria-label="Next frame" disabled>+</button>
+          <output id="clock">0:00 / 0:00</output>
+          <select id="rate" aria-label="Playback speed">
+            <option value="0.25">0.25×</option>
+            <option value="0.5">0.5×</option>
+            <option value="1" selected>1×</option>
+            <option value="2">2×</option>
+          </select>
+          <input id="position" type="range" min="0" max="0" value="0" aria-label="Frame" disabled>
+        </div>
+        <div class="links">
+          <span id="id"></span>
+          <a id="mainLink" download>Main MP4</a>
+          <a id="wristLink" download>Wrist MP4</a>
+        </div>
+        <p id="error" role="alert" hidden></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
