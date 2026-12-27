@@ -1,8 +1,8 @@
 {
   "source": "pi60_v2/full_sources.json",
   "fps": 20,
-  "episodes": 2435,
-  "frames": 739835,
+  "episodes": 2425,
+  "frames": 728571,
   "task_index": [
     "cup_trap",
     "edge_rescue",
@@ -94,19 +94,19 @@
       "missing_joint_margins": 300
     },
     "edge_rescue": {
-      "episodes": 150,
-      "frames": 31280,
+      "episodes": 146,
+      "frames": 30285,
       "paused_frames": 0,
       "paused_fraction": 0.0,
       "over_evaluation_limit": 0,
       "commits": {
-        "465a62ce3": 150
+        "465a62ce3": 146
       },
       "videos": {
         "longest": {
-          "episode_index": 366,
-          "frames": 351,
-          "file": "videos/edge_rescue/longest_ep0366.mp4"
+          "episode_index": 374,
+          "frames": 331,
+          "file": "videos/edge_rescue/longest_ep0374.mp4"
         },
         "median": {
           "episode_index": 346,
@@ -114,14 +114,14 @@
           "file": "videos/edge_rescue/median_ep0346.mp4"
         },
         "perturbed": {
-          "episode_index": 389,
+          "episode_index": 388,
           "frames": 212,
-          "file": "videos/edge_rescue/perturbed_ep0389.mp4"
+          "file": "videos/edge_rescue/perturbed_ep0388.mp4"
         },
         "approach": {
-          "episode_index": 440,
+          "episode_index": 436,
           "frames": 212,
-          "file": "videos/edge_rescue/approach_ep0440.mp4"
+          "file": "videos/edge_rescue/approach_ep0436.mp4"
         }
       },
       "missing_video_types": [],
@@ -138,19 +138,19 @@
       },
       "videos": {
         "longest": {
-          "episode_index": 499,
+          "episode_index": 495,
           "frames": 382,
-          "file": "videos/panel_operation/longest_ep0499.mp4"
+          "file": "videos/panel_operation/longest_ep0495.mp4"
         },
         "median": {
-          "episode_index": 517,
+          "episode_index": 513,
           "frames": 211,
-          "file": "videos/panel_operation/median_ep0517.mp4"
+          "file": "videos/panel_operation/median_ep0513.mp4"
         },
         "perturbed": {
-          "episode_index": 521,
+          "episode_index": 517,
           "frames": 211,
-          "file": "videos/panel_operation/perturbed_ep0521.mp4"
+          "file": "videos/panel_operation/perturbed_ep0517.mp4"
         },
         "approach": null
       },
@@ -172,14 +172,14 @@
       },
       "videos": {
         "longest": {
-          "episode_index": 697,
+          "episode_index": 693,
           "frames": 500,
-          "file": "videos/peg_pull/longest_ep0697.mp4"
+          "file": "videos/peg_pull/longest_ep0693.mp4"
         },
         "median": {
-          "episode_index": 821,
+          "episode_index": 817,
           "frames": 334,
-          "file": "videos/peg_pull/median_ep0821.mp4"
+          "file": "videos/peg_pull/median_ep0817.mp4"
         },
         "perturbed": null,
         "approach": null
@@ -203,14 +203,14 @@
       },
       "videos": {
         "longest": {
-          "episode_index": 917,
+          "episode_index": 913,
           "frames": 428,
-          "file": "videos/peg_push/longest_ep0917.mp4"
+          "file": "videos/peg_push/longest_ep0913.mp4"
         },
         "median": {
-          "episode_index": 912,
+          "episode_index": 908,
           "frames": 337,
-          "file": "videos/peg_push/median_ep0912.mp4"
+          "file": "videos/peg_push/median_ep0908.mp4"
         },
         "perturbed": null,
         "approach": null
@@ -232,14 +232,14 @@
       },
       "videos": {
         "longest": {
-          "episode_index": 1349,
+          "episode_index": 1345,
           "frames": 270,
-          "file": "videos/pick_place/longest_ep1349.mp4"
+          "file": "videos/pick_place/longest_ep1345.mp4"
         },
         "median": {
-          "episode_index": 1067,
+          "episode_index": 1063,
           "frames": 238,
-          "file": "videos/pick_place/median_ep1067.mp4"
+          "file": "videos/pick_place/median_ep1063.mp4"
         },
         "perturbed": null,
         "approach": null
@@ -252,33 +252,34 @@
     },
     "push_t": {
       "episodes": 200,
-      "frames": 67451,
-      "paused_frames": 8625,
-      "paused_fraction": 0.127870602363197,
+      "frames": 59389,
+      "paused_frames": 29,
+      "paused_fraction": 0.0004883059152368283,
       "over_evaluation_limit": 0,
       "commits": {
-        "b4cb80658": 200
+        "65b685a64": 56,
+        "b4cb80658": 144
       },
       "videos": {
         "longest": {
-          "episode_index": 1465,
-          "frames": 703,
-          "file": "videos/push_t/longest_ep1465.mp4"
+          "episode_index": 1450,
+          "frames": 678,
+          "file": "videos/push_t/longest_ep1450.mp4"
         },
         "median": {
-          "episode_index": 1386,
-          "frames": 322,
-          "file": "videos/push_t/median_ep1386.mp4"
+          "episode_index": 1436,
+          "frames": 288,
+          "file": "videos/push_t/median_ep1436.mp4"
         },
         "perturbed": {
-          "episode_index": 1391,
-          "frames": 322,
-          "file": "videos/push_t/perturbed_ep1391.mp4"
+          "episode_index": 1467,
+          "frames": 288,
+          "file": "videos/push_t/perturbed_ep1467.mp4"
         },
         "approach": {
-          "episode_index": 1503,
-          "frames": 325,
-          "file": "videos/push_t/approach_ep1503.mp4"
+          "episode_index": 1465,
+          "frames": 290,
+          "file": "videos/push_t/approach_ep1465.mp4"
         }
       },
       "missing_video_types": [],
@@ -295,24 +296,24 @@
       },
       "videos": {
         "longest": {
-          "episode_index": 1639,
+          "episode_index": 1635,
           "frames": 307,
-          "file": "videos/rail_return/longest_ep1639.mp4"
+          "file": "videos/rail_return/longest_ep1635.mp4"
         },
         "median": {
-          "episode_index": 1573,
+          "episode_index": 1569,
           "frames": 270,
-          "file": "videos/rail_return/median_ep1573.mp4"
+          "file": "videos/rail_return/median_ep1569.mp4"
         },
         "perturbed": {
-          "episode_index": 1554,
+          "episode_index": 1550,
           "frames": 269,
-          "file": "videos/rail_return/perturbed_ep1554.mp4"
+          "file": "videos/rail_return/perturbed_ep1550.mp4"
         },
         "approach": {
-          "episode_index": 1596,
+          "episode_index": 1592,
           "frames": 269,
-          "file": "videos/rail_return/approach_ep1596.mp4"
+          "file": "videos/rail_return/approach_ep1592.mp4"
         }
       },
       "missing_video_types": [],
@@ -329,14 +330,14 @@
       },
       "videos": {
         "longest": {
-          "episode_index": 1661,
+          "episode_index": 1657,
           "frames": 458,
-          "file": "videos/ring_on_peg/longest_ep1661.mp4"
+          "file": "videos/ring_on_peg/longest_ep1657.mp4"
         },
         "median": {
-          "episode_index": 1678,
+          "episode_index": 1674,
           "frames": 396,
-          "file": "videos/ring_on_peg/median_ep1678.mp4"
+          "file": "videos/ring_on_peg/median_ep1674.mp4"
         },
         "perturbed": null,
         "approach": null
@@ -358,24 +359,24 @@
       },
       "videos": {
         "longest": {
-          "episode_index": 1866,
+          "episode_index": 1862,
           "frames": 604,
-          "file": "videos/stack_blocks/longest_ep1866.mp4"
+          "file": "videos/stack_blocks/longest_ep1862.mp4"
         },
         "median": {
-          "episode_index": 1856,
+          "episode_index": 1852,
           "frames": 463,
-          "file": "videos/stack_blocks/median_ep1856.mp4"
+          "file": "videos/stack_blocks/median_ep1852.mp4"
         },
         "perturbed": {
-          "episode_index": 1881,
+          "episode_index": 1877,
           "frames": 465,
-          "file": "videos/stack_blocks/perturbed_ep1881.mp4"
+          "file": "videos/stack_blocks/perturbed_ep1877.mp4"
         },
         "approach": {
-          "episode_index": 1879,
+          "episode_index": 1875,
           "frames": 462,
-          "file": "videos/stack_blocks/approach_ep1879.mp4"
+          "file": "videos/stack_blocks/approach_ep1875.mp4"
         }
       },
       "missing_video_types": [],
@@ -395,14 +396,14 @@
       },
       "videos": {
         "longest": {
-          "episode_index": 2021,
+          "episode_index": 2017,
           "frames": 499,
-          "file": "videos/stack_bridge/longest_ep2021.mp4"
+          "file": "videos/stack_bridge/longest_ep2017.mp4"
         },
         "median": {
-          "episode_index": 1962,
+          "episode_index": 1958,
           "frames": 444,
-          "file": "videos/stack_bridge/median_ep1962.mp4"
+          "file": "videos/stack_bridge/median_ep1958.mp4"
         },
         "perturbed": null,
         "approach": null
@@ -414,68 +415,68 @@
       "missing_joint_margins": 135
     },
     "upright": {
-      "episodes": 200,
-      "frames": 44619,
-      "paused_frames": 1753,
-      "paused_fraction": 0.03928819561173491,
+      "episodes": 198,
+      "frames": 44081,
+      "paused_frames": 1725,
+      "paused_fraction": 0.03913250606837413,
       "over_evaluation_limit": 0,
       "commits": {
-        "280cf572c": 200
+        "280cf572c": 198
       },
       "videos": {
         "longest": {
-          "episode_index": 2142,
+          "episode_index": 2138,
           "frames": 330,
-          "file": "videos/upright/longest_ep2142.mp4"
+          "file": "videos/upright/longest_ep2138.mp4"
         },
         "median": {
-          "episode_index": 2128,
+          "episode_index": 2124,
           "frames": 217,
-          "file": "videos/upright/median_ep2128.mp4"
+          "file": "videos/upright/median_ep2124.mp4"
         },
         "perturbed": {
-          "episode_index": 2156,
+          "episode_index": 2152,
           "frames": 217,
-          "file": "videos/upright/perturbed_ep2156.mp4"
+          "file": "videos/upright/perturbed_ep2152.mp4"
         },
         "approach": {
-          "episode_index": 2273,
+          "episode_index": 2267,
           "frames": 217,
-          "file": "videos/upright/approach_ep2273.mp4"
+          "file": "videos/upright/approach_ep2267.mp4"
         }
       },
       "missing_video_types": [],
       "missing_joint_margins": 0
     },
     "wine_rack": {
-      "episodes": 150,
-      "frames": 51581,
-      "paused_frames": 13,
-      "paused_fraction": 0.0002520307865299238,
+      "episodes": 146,
+      "frames": 49912,
+      "paused_frames": 12,
+      "paused_fraction": 0.00024042314473473312,
       "over_evaluation_limit": 0,
       "commits": {
-        "280cf572c": 150
+        "280cf572c": 146
       },
       "videos": {
         "longest": {
-          "episode_index": 2431,
-          "frames": 552,
-          "file": "videos/wine_rack/longest_ep2431.mp4"
+          "episode_index": 2412,
+          "frames": 479,
+          "file": "videos/wine_rack/longest_ep2412.mp4"
         },
         "median": {
-          "episode_index": 2303,
-          "frames": 322,
-          "file": "videos/wine_rack/median_ep2303.mp4"
+          "episode_index": 2301,
+          "frames": 319,
+          "file": "videos/wine_rack/median_ep2301.mp4"
         },
         "perturbed": {
-          "episode_index": 2317,
+          "episode_index": 2311,
           "frames": 320,
-          "file": "videos/wine_rack/perturbed_ep2317.mp4"
+          "file": "videos/wine_rack/perturbed_ep2311.mp4"
         },
         "approach": {
-          "episode_index": 2378,
+          "episode_index": 2371,
           "frames": 318,
-          "file": "videos/wine_rack/approach_ep2378.mp4"
+          "file": "videos/wine_rack/approach_ep2371.mp4"
         }
       },
       "missing_video_types": [],
