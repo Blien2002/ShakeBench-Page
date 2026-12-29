@@ -1,0 +1,369 @@
+{
+  "model": {
+    "base": "pi05_base",
+    "pi05": true,
+    "paligemma_variant": "gemma_2b_lora",
+    "action_expert_variant": "gemma_300m_lora",
+    "discrete_state_input": false,
+    "action_horizon": 10,
+    "action_dim": 32,
+    "osc_action_dim": 7,
+    "freeze_filter": "MODEL.get_freeze_filter()",
+    "trainable_dtype": "float32",
+    "frozen_dtype": "bfloat16",
+    "trainable_parameters": {
+      "total": 466957072,
+      "lora": 49987584,
+      "vision": 414803696,
+      "action_time": 2165792
+    }
+  },
+  "training": {
+    "steps": 60000,
+    "seed": 0,
+    "batch_size": 56,
+    "per_device": 8,
+    "physical_gpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "memory_share": 0.92,
+    "ema": null,
+    "optimizer": "AdamW",
+    "b1": 0.9,
+    "b2": 0.95,
+    "eps": 1e-08,
+    "weight_decay": 1e-10,
+    "clip_gradient_norm": 1,
+    "warmup_steps": 1000,
+    "peak_lr": 5e-05,
+    "decay": "cosine",
+    "decay_steps": 60000,
+    "final_lr": 5e-06,
+    "checkpoint_interval": 5000,
+    "first_checkpoint": 30000,
+    "retained_steps": [
+      30000,
+      40000,
+      50000,
+      60000
+    ],
+    "resumed_at": 55080
+  },
+  "data": {
+    "totals": {
+      "episodes": 2425,
+      "frames": 728571,
+      "eligible": 713086
+    },
+    "tasks": {
+      "cup_trap": {
+        "episodes": 300,
+        "frames": 75584,
+        "eligible": 68278
+      },
+      "edge_rescue": {
+        "episodes": 146,
+        "frames": 30285,
+        "eligible": 30285
+      },
+      "panel_operation": {
+        "episodes": 200,
+        "frames": 49872,
+        "eligible": 49435
+      },
+      "peg_pull": {
+        "episodes": 200,
+        "frames": 67089,
+        "eligible": 66015
+      },
+      "peg_push": {
+        "episodes": 200,
+        "frames": 66982,
+        "eligible": 66981
+      },
+      "pick_place": {
+        "episodes": 300,
+        "frames": 71849,
+        "eligible": 70584
+      },
+      "push_t": {
+        "episodes": 200,
+        "frames": 59389,
+        "eligible": 59360
+      },
+      "rail_return": {
+        "episodes": 100,
+        "frames": 27042,
+        "eligible": 27010
+      },
+      "ring_on_peg": {
+        "episodes": 200,
+        "frames": 79956,
+        "eligible": 78848
+      },
+      "stack_blocks": {
+        "episodes": 100,
+        "frames": 46714,
+        "eligible": 46229
+      },
+      "stack_bridge": {
+        "episodes": 135,
+        "frames": 59816,
+        "eligible": 57805
+      },
+      "upright": {
+        "episodes": 198,
+        "frames": 44081,
+        "eligible": 42356
+      },
+      "wine_rack": {
+        "episodes": 146,
+        "frames": 49912,
+        "eligible": 49900
+      }
+    },
+    "sampling": "uniform task, uniform train_index frame",
+    "action_chunk": "10 steps, repeat final action at episode boundary",
+    "rng": "numpy.default_rng([0, step])",
+    "image_resize": "cv2.INTER_AREA 256x256 to 224x224",
+    "augmentation": {
+      "main_crop_fraction": 0.95,
+      "main_rotation_degrees": [
+        -5,
+        5
+      ],
+      "brightness": 0.3,
+      "contrast": 0.4,
+      "saturation": 0.5
+    },
+    "normalization": {
+      "state": {
+        "mean": [
+          0.5319345127038179,
+          0.005859623659764269,
+          0.484933354125863,
+          0.09107590104232945,
+          -0.06287535302286756,
+          -0.029439450752631807,
+          0.024625929323322044,
+          -0.024498474539803257
+        ],
+        "std": [
+          0.08913500466636626,
+          0.11365602919422244,
+          0.06366056094834191,
+          2.952814429864473,
+          0.9277609169253709,
+          0.26451212557629517,
+          0.014069940850906093,
+          0.013992697371595147
+        ],
+        "q01": [
+          0.3045018374919891,
+          -0.23179277628660203,
+          0.3900740444660187,
+          -3.141390562057495,
+          -2.3783536911010743,
+          -1.377041220664978,
+          0.00015362896519945934,
+          -0.039984336495399474
+        ],
+        "q99": [
+          0.752422046661377,
+          0.20582048743963263,
+          0.6586344182491315,
+          3.141404151916504,
+          2.484549760818482,
+          0.42109494507312817,
+          0.03999481722712517,
+          -6.218755806912607e-05
+        ]
+      },
+      "actions": {
+        "mean": [
+          0.026770397205518718,
+          -0.003713280114690795,
+          0.013430794447072639,
+          0.0019481487862910423,
+          0.0017824714498541896,
+          0.002785119775074473,
+          0.2648485871658356
+        ],
+        "std": [
+          0.13582224044812674,
+          0.21109025923784197,
+          0.2066378751829359,
+          0.03115567986244578,
+          0.03631098671829974,
+          0.10204137057470325,
+          0.9642900112947195
+        ],
+        "q01": [
+          -0.362667441368103,
+          -0.5363860487937927,
+          -0.5,
+          -0.5,
+          -0.5,
+          -0.44999998807907104,
+          -1.0
+        ],
+        "q99": [
+          0.4880084931850436,
+          0.5788639187812805,
+          0.5164795100688949,
+          0.5,
+          0.5,
+          0.44999998807907104,
+          1.0
+        ]
+      }
+    },
+    "action_order": [
+      "dx",
+      "dy",
+      "dz",
+      "drx",
+      "dry",
+      "drz",
+      "gripper"
+    ],
+    "original_rotation_tail_fraction": {
+      "cup_trap": [
+        0.0,
+        0.0
+      ],
+      "edge_rescue": [
+        0.012349347861977876,
+        0.026118540531616313
+      ],
+      "panel_operation": [
+        0.007599454603785691,
+        0.0
+      ],
+      "peg_pull": [
+        0.0,
+        0.0029811146387634336
+      ],
+      "peg_push": [
+        0.0005225284404765459,
+        0.010704368337762385
+      ],
+      "pick_place": [
+        0.001183036646299879,
+        0.007056465643223983
+      ],
+      "push_t": [
+        0.0009260974254491572,
+        0.0020879287410126455
+      ],
+      "rail_return": [
+        0.004733377708749353,
+        0.00022187708009762592
+      ],
+      "ring_on_peg": [
+        0.0,
+        0.0
+      ],
+      "stack_blocks": [
+        0.0,
+        0.0
+      ],
+      "stack_bridge": [
+        0.0,
+        0.0
+      ],
+      "upright": [
+        0.10820988634559107,
+        0.017672012885370115
+      ],
+      "wine_rack": [
+        0.07286824811668537,
+        0.07651466581182882
+      ]
+    }
+  },
+  "checks": {
+    "same_batch": {
+      "loss": [
+        0.09319364279508591,
+        0.09319364279508591,
+        0.09319364279508591,
+        0.09319364279508591,
+        0.09319364279508591,
+        0.09319364279508591,
+        0.09319364279508591
+      ],
+      "gradient_norm": [
+        0.6653709411621094,
+        0.6653709411621094,
+        0.6653709411621094,
+        0.6653709411621094,
+        0.6653709411621094,
+        0.6653709411621094,
+        0.6653709411621094
+      ],
+      "relative_difference": [
+        0.0,
+        0.0
+      ]
+    },
+    "speed_10_steps": {
+      "seconds": [
+        11.79,
+        2.289,
+        1.647,
+        1.648,
+        1.648,
+        1.652,
+        1.65,
+        1.64,
+        1.644,
+        1.652
+      ],
+      "mean": 1.718888888888889,
+      "estimated_hours": 28.648148148148145,
+      "peak_GiB_by_device": {
+        "0": 18.499755382537842,
+        "1": 18.499755382537842,
+        "2": 18.499755382537842,
+        "3": 18.499755382537842,
+        "4": 18.499755382537842,
+        "5": 18.499755382537842,
+        "6": 18.499755382537842
+      }
+    },
+    "restore": {
+      "same_metrics": true,
+      "step": 4,
+      "loss": 0.06441954523324966,
+      "gradient_norm": 0.30583634972572327
+    },
+    "inference": {
+      "max_abs": 0.0,
+      "checkpoint": "verify7-56/0000003.npz",
+      "trainable": 466957072,
+      "verified_head": [
+        "PaliGemma/img/head/kernel",
+        "PaliGemma/img/head/bias"
+      ]
+    }
+  },
+  "evaluation": {
+    "checkpoint_step": 60000,
+    "K": 5,
+    "scenario": "S0",
+    "delay_steps": 0,
+    "frequency_hz": 20,
+    "suite": "v3",
+    "selected": 65,
+    "original_pairs": 49,
+    "old_model": "pi80/ckpt/0060000.npz",
+    "new_model": "pi60_v2/ckpt/0060000.npz"
+  }
+}
